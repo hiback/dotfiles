@@ -2,9 +2,17 @@ return {
   {
     "mrjones2014/smart-splits.nvim",
     lazy = false,
+    dependencies = {
+      {
+        "smart-splits-nvim/backend-tmux",
+        main = "smart-splits-backend-tmux",
+        opts = { disable_nav_when_zoomed = true },
+      },
+    },
     opts = {
-      disable_multiplexer_nav_when_zoomed = true,
-      log_level = "fatal",
+      -- 不在 tmux 中时静默回退到普通窗口移动
+      mux = { backend = "smart-splits-backend-tmux", warn_if_unusable = false },
+      log = { level = "error" },
     },
     keys = {
       { "<C-h>", function() require("smart-splits").move_cursor_left() end, desc = "Move to left split" },

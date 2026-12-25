@@ -19,8 +19,11 @@ return {
     arg = "leet",
     ---@type lc.storage
     storage = {
-      home = "~/work/leetcode",
-      cache = "~/work/leetcode/.cache",
+      home = "~/work/tries/job/leedcode-learn/leetcode",
+      cache = vim.fn.stdpath("cache") .. "/leetcode",
+    },
+    editor = {
+      reset_previous_code = false,
     },
   },
 }
