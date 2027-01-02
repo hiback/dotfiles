@@ -4,3 +4,4 @@ python = "3.13"
 pi = "latest"
 claude = "latest"
 "aqua:vercel-labs/agent-browser" = "latest"
+"npm:camoucat" = { version = "latest", allow_low_downloads = true, postinstall = "camoucat fetch" }
